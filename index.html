@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soundboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="scroll-wrapper">
+        <header class="app-header">
+            <div class="brand">
+                <h1>Soundboard</h1>
+                <span id="window-info">Rozdzielczość: -- x --</span>
+            </div>
+            <div class="controls">
+                <div class="session-info">
+                    Czas sesji: <span id="session-timer">00:00</span>
+                </div>
+                <button id="metronome-btn" class="control-btn">
+                    <span class="led"></span> Metronom
+                </button>
+            </div>
+                        <div id="visual-indicator"></div>
+        </header>
+
+        <main class="app-main">
+                        <div class="pad-grid">
+                                <div class="pad" data-key="1">
+                                        <video src="1.mp4#t=0.05" preload="metadata" class="pad-video" playsinline></video>
+                    <span class="pad-label">1</span>
+                </div>
+                                <div class="pad" data-key="2">
+                    <video src="2.mp4" preload="metadata" class="pad-video" playsinline></video>
+                    <span class="pad-label">2</span>
+                </div>
+                                <div class="pad" data-key="3">
+                    <video src="3.mp4" preload="metadata" class="pad-video" playsinline></video>
+                    <span class="pad-label">3</span>
+                </div>
+                                <div class="pad" data-key="4">
+                    <video src="4.mp4" preload="metadata" class="pad-video" playsinline></video>
+                    <span class="pad-label">4</span>
+                </div>
+            </div>
+        </main>
+
+                        <audio id="metronom" src="tick.mp3"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
