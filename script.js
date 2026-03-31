@@ -85,3 +85,10 @@ const toggleMetronome = () => {
     }
 };
 metronomeBtn.addEventListener('click', toggleMetronome);
+
+window.addEventListener('keydown', (event) => {
+    if (event.code === 'Space') {
+        event.preventDefault();
+        toggleMetronome();
+    }
+});
